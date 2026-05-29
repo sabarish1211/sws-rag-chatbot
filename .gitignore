@@ -12,6 +12,7 @@ env/
 
 # ChromaDB
 backend/chroma_db/
+.env.example
 
 # Node
 node_modules/
